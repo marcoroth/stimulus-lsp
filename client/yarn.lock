@@ -2,10 +2,10 @@
 # yarn lockfile v1
 
 
-"@types/vscode@^1.140.0":
-  version "1.140.0"
-  resolved "https://registry.yarnpkg.com/@types/vscode/-/vscode-1.140.0.tgz#cc1db266d6e7a2fe7a0a7ed7f96620f267344db2"
-  integrity sha512-KAB5RBZIgnUhpp4mKsVJPPHLOQKu6WtGy2xpfWjaajEXO4xIIC+UESAXLiQ9ewx6QD1uBmvC/S8BJzkbvv4bRA==
+"@types/vscode@^1.150.0":
+  version "1.150.0"
+  resolved "https://registry.yarnpkg.com/@types/vscode/-/vscode-1.150.0.tgz#e5788deea94be05f9a2038998e33d466c0e60f83"
+  integrity sha512-1o/yKUmMS2GUkF7dJbALShRsZT95RmYYhHgv5SVwQOO4k9owlrYprooxuzMd5KqWiUkm4lTZd7URkVu5SbFFOQ==
 
 balanced-match@^1.0.0:
   version "1.0.2"
